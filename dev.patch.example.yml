@@ -1,0 +1,9 @@
+# Load the plugin straight from source in a dsh checkout:
+#   pnpm dsh web --patch local/dsh-stream-cards/dev.patch.yml
+# Copy this file to dev.patch.yml and replace the absolute path.
+- insert:
+    - id: dsh-stream-cards
+      name: '/absolute/path/to/deepseek-harness/local/dsh-stream-cards/src/index.ts'
+      config:
+        defaultOn: true
+        vaultDir: '~/dsh-stream-vault'

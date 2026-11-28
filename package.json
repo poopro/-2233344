@@ -1,0 +1,51 @@
+{
+  "name": "dsh-stream-cards",
+  "version": "0.1.0",
+  "description": "Stream mode for DeepSeek Harness: answer each message as an independent card, keep only the ones worth keeping.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "author": "poopro",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poopro/-2233344.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "agent",
+    "context"
+  ],
+  "engines": {
+    "dsh": ">=0.2.3-alpha.2 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "zod": "^4.6.6"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-llm": "*",
+    "@deepseek-ai/dsh-session": "*"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.0"
+  }
+}

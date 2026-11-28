@@ -1,0 +1,10 @@
+# Inserted after @deepseek-ai/dsh-base. Override any key from your profile's
+# cordis.patch.yml by restating this row with the same id.
+- insert:
+    - id: dsh-stream-cards
+      name: dsh-stream-cards
+      config:
+        # Sessions without an explicit /stream choice stay in normal mode.
+        defaultOn: false
+        # Where /keep saves Markdown notes. ~ is your home directory.
+        vaultDir: '~/dsh-stream-vault'
